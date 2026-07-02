@@ -78,23 +78,23 @@ export default function App() {
           </ScrollView>
 
           <BookCard
-            image="https://cdn-icons-png.flaticon.com/512/2721/2721264.png"
-            title="Lógica de Programação"
-            author="Edécio Fernando Iepsen"
+            image="https://cdn-icons-png.flaticon.com/512/3135/3135755.png"
+            title="Coraline"
+            author="Robert C. Martin"
+            rating="4.9"
+          />
+
+          <BookCard
+            image="https://cdn-icons-png.flaticon.com/512/3063/3063822.png"
+            title="O Pequeno Príncipe"
+            author="Antoine de Saint-Exupéry"
             rating="4.8"
           />
 
           <BookCard
-            image="https://cdn-icons-png.flaticon.com/512/4248/4248443.png"
-            title="Banco de Dados"
-            author="Elmasri / Navathe"
-            rating="4.6"
-          />
-
-          <BookCard
-            image="https://cdn-icons-png.flaticon.com/512/2920/2920349.png"
-            title="Engenharia de Software"
-            author="Ian Sommerville"
+            image="https://cdn-icons-png.flaticon.com/512/2436/2436874.png"
+            title="O jardim Secreto"
+            author="Machado de Assis"
             rating="4.7"
           />
         </ScrollView>
